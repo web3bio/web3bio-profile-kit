@@ -232,7 +232,7 @@ export const detectPlatform = (term: string): Platform | null => {
     if (regex.test(value)) return platform;
   }
 
-  return value.includes(".") ? Platform.ens : Platform.farcaster;
+  return value.includes(".") ? Platform.ens : Platform.twitter;
 };
 
 /**
