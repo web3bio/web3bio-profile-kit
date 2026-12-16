@@ -50,11 +50,11 @@ const PLATFORM_PATTERNS = new Map([
   [REGEX.SEEKERID, Platform.seekerid],
   [REGEX.BTC_ADDRESS, Platform.bitcoin],
   [REGEX.SOLANA_ADDRESS, Platform.solana],
+  [REGEX.TWITTER, Platform.twitter],
   [REGEX.FARCASTER, Platform.farcaster],
   [REGEX.CLUSTERS, Platform.clusters],
   [REGEX.NEXT_ID, Platform.nextid],
   [REGEX.NOSTR, Platform.nostr],
-  [REGEX.TWITTER, Platform.twitter],
 ]);
 
 const WEB3_ADDRESS_PATTERNS = new Map<Platform, RegExp>([
